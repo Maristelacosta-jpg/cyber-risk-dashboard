@@ -1,23 +1,11 @@
-# Cyber Risk Dashboard
+## Arquitetura
 
-Dashboard de monitoramento de riscos cibernéticos desenvolvido com Python, Streamlit, Power BI e Machine Learning.
+CSV → Python → Pandas → Streamlit → Dashboard
 
-## Tecnologias
+## Indicadores
 
-- Python
-- Pandas
-- Streamlit
-- Power BI
-- Scikit-Learn
-
-## Funcionalidades
-
-- Monitoramento de incidentes
-- Indicadores de risco
-- Score de segurança
-- Análise preditiva
-- Dashboard executivo
-
-## Objetivo
-
-Demonstrar competências em Cibersegurança, Business Intelligence e Análise de Dados.
+- Total de Incidentes
+- Incidentes Críticos
+- Score de Risco
+- Vulnerabilidades
+- Compliance LGPD
